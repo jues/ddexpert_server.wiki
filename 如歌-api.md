@@ -1,6 +1,6 @@
 内网测试  
-http://192.168.199.214:3000   网站  
-http://192.168.199.214:3000/api/v1/  API  
+http://192.168.1.214:3000   网站  
+http://192.168.1.214:3000/api/v1/  API  
 
 
 [用户角色与权限](https://github.com/StoneRan/ddexpert_server/wiki/用户角色与权限 "用户角色与权限")  
