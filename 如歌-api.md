@@ -8,6 +8,7 @@ http://192.168.1.214:3000/api/v1/  API
 [注册登录](https://github.com/jues/ddexpert_server/wiki/注册登录 "注册登录")  
 [主题列表](https://github.com/jues/ddexpert_server/wiki/主题列表 "主题列表")  
 [主题](https://github.com/jues/ddexpert_server/wiki/主题 "主题")  
+[歌曲](https://github.com/jues/ddexpert_server/wiki/歌曲 "歌曲")  
 [评论](https://github.com/jues/ddexpert_server/wiki/评论 "评论")  
 [行业列表](https://github.com/jues/ddexpert_server/wiki/行业列表 "行业列表")  
 [专家列表](https://github.com/jues/ddexpert_server/wiki/专家列表 "专家列表")  
