@@ -14,6 +14,7 @@ http://192.168.1.214:3000/api/v1/  API
 [专家列表](https://github.com/jues/ddexpert_server/wiki/专家列表 "专家列表")  
 [搜索](https://github.com/jues/ddexpert_server/wiki/搜索 "搜索")  
 [用户](https://github.com/jues/ddexpert_server/wiki/用户 "用户")  
+[关注](https://github.com/jues/ddexpert_server/wiki/关注 "关注")  
 [评价](https://github.com/jues/ddexpert_server/wiki/评价 "评价")  
 [消息通知](https://github.com/jues/ddexpert_server/wiki/消息通知 "消息通知")  
 [图片上传](https://github.com/jues/ddexpert_server/wiki/图片上传 "图片上传")  
