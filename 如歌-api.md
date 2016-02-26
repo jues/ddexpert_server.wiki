@@ -19,5 +19,6 @@ http://192.168.1.214:3000/api/v1/  API
 [消息通知](https://github.com/jues/ddexpert_server/wiki/消息通知 "消息通知")  
 [图片上传](https://github.com/jues/ddexpert_server/wiki/图片上传 "图片上传")  
 [支付流程](https://github.com/jues/ddexpert_server/wiki/支付流程 "支付流程")  
+[反馈](https://github.com/jues/ddexpert_server/wiki/反馈 "反馈")  
 
 [聊天协议](https://github.com/jues/ddexpert_server/wiki/聊天协议 "聊天协议")  
